@@ -1,4 +1,5 @@
-Welcome to the sfdx-toolbox-package-utils wiki!
+# Welcome to the sfdx-toolbox-package-utils wiki!
 
 
-Tips
+Various details regarding the plugin's commands and behavior
+* 
